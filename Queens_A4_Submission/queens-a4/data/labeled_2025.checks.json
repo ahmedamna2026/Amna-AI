@@ -1,0 +1,14 @@
+{
+  "eligible_2025": 7908,
+  "labeled_2025": 7894,
+  "development": {
+    "rows": 3750,
+    "ones": 2030,
+    "positive_share": 0.5413333333333333
+  },
+  "holdout": {
+    "rows": 4144,
+    "ones": 2200,
+    "positive_share": 0.5308880308880309
+  }
+}
